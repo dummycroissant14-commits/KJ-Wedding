@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kevin &amp; Jessie · 20 November 2027</title>
+<meta name="description" content="Together with our families, we joyfully invite you to celebrate the wedding of Kevin Kurniawan &amp; Jessie Asley on 20 November 2027 in Medan.">
+<meta property="og:title" content="Kevin &amp; Jessie · Wedding Invitation">
+<meta property="og:description" content="Saturday, 20 November 2027 · Medan, North Sumatra">
+<meta property="og:image" content="assets/photo-1.jpg">
+<meta name="theme-color" content="#35402F">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+:root{--ivory:#F4F0E7;--cream:#EAE2D5;--champ:#CBBDA8;--taupe:#A99B85;--olive:#707253;--sage:#A5AA91;--forest:#35402F;--burg:#743B42;--gold:#B29A70;
+--serif:'Cormorant Garamond','Cormorant',Georgia,'Times New Roman',serif;--script:'Pinyon Script','Snell Roundhand',cursive}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--serif);font-size:1.2rem;line-height:1.6;color:var(--forest);background:var(--cream);overflow-x:hidden}
+body.lock{overflow:hidden}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:90;opacity:.2;mix-blend-mode:multiply;
+background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .38 0 0 0 0 .28 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+h1,h2,h3{font-weight:500}
+a{color:inherit}
+.script{font-family:var(--script);font-weight:400;line-height:1.1}
+.sprig{position:absolute;color:var(--olive);pointer-events:none}
+.gold{color:var(--gold)}
+.divider{display:flex;align-items:center;justify-content:center;gap:.9rem;color:var(--gold);margin:1.2rem auto;max-width:260px}
+.divider::before,.divider::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.divider::after{transform:scaleX(-1)}
+.divider i{width:7px;height:7px;border:1px solid currentColor;transform:rotate(45deg)}
+.wrap{max-width:760px;margin:0 auto;padding:0 1.5rem}
+
+/* ---------- cover / envelope ---------- */
+#cover{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2rem;text-align:center;color:var(--ivory);
+background:radial-gradient(120% 90% at 50% 40%,#46543d,var(--forest) 70%);transition:transform 1.2s cubic-bezier(.7,0,.2,1),opacity 1.2s}
+#cover.gone{transform:translateY(-105%);opacity:.4;pointer-events:none}
+#cover .sprig{width:120px;opacity:.5;color:var(--sage)}
+#cover .tl{top:-10px;left:-14px;transform:rotate(140deg)}#cover .tr{top:-10px;right:-14px;transform:rotate(-140deg) scaleX(-1)}
+#cover .bl{bottom:-10px;left:-14px;transform:rotate(30deg)}#cover .br{bottom:-10px;right:-14px;transform:rotate(-30deg) scaleX(-1)}
+#cover .to{font-style:italic;color:var(--champ);font-size:1.05rem}
+#cover .to b{display:block;font-style:normal;font-weight:500;font-size:1.5rem;color:var(--ivory);margin-top:.2rem}
+.env{position:relative;width:min(84vw,380px);aspect-ratio:1.45;background:linear-gradient(160deg,#f7f3ea,var(--ivory) 55%,#e9e1d1);box-shadow:0 30px 60px -20px #0009,0 0 0 1px #0002;cursor:pointer;border:0;perspective:900px}
+.env::before,.env::after{content:"";position:absolute;bottom:0;width:100%;height:100%;z-index:2}
+.env::before{left:0;background:linear-gradient(135deg,#efe8d9,#e4dac7);clip-path:polygon(0 0,0 100%,100% 100%,50% 52%)}
+.env::after{left:0;background:linear-gradient(225deg,#f1ebde,#e6dcc9);clip-path:polygon(100% 0,100% 100%,0 100%,50% 52%)}
+.flap{position:absolute;left:0;top:0;width:100%;height:58%;z-index:4;transform-origin:top;transition:transform 1s ease,z-index 0s .45s;filter:drop-shadow(0 6px 6px #0003)}
+.flap svg{width:100%;height:100%;display:block}
+.env.open .flap{transform:rotateX(180deg);z-index:1}
+.seal{position:absolute;left:50%;top:58%;width:23%;aspect-ratio:1;transform:translate(-50%,-50%);z-index:5;border-radius:50%;display:grid;place-items:center;
+background:radial-gradient(circle at 35% 30%,#fbf8f0,#e7dec9 55%,#c9bb9d);box-shadow:0 4px 10px #0005,inset 0 -3px 5px #8b7a5a66,inset 0 3px 4px #fff;transition:opacity .5s,transform .6s}
+.seal::before{content:"";position:absolute;inset:7%;border-radius:50%;border:1px solid #a99b8588;box-shadow:inset 0 1px 3px #8b7a5a55}
+.seal span{font-family:var(--script);font-size:clamp(1.4rem,6.4vw,2.1rem);color:#8f7e5c;text-shadow:0 1px 0 #fff,0 -1px 1px #7a6a4a88;letter-spacing:-.04em}
+.env.open .seal{opacity:0;transform:translate(-50%,-50%) scale(1.3)}
+.tap{font-style:italic;color:var(--champ);letter-spacing:.04em;animation:pulse 2.6s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.4}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:4.5rem 1.25rem 3rem;overflow:hidden;
+background:linear-gradient(180deg,var(--ivory),var(--cream))}
+.silk{position:absolute;inset:0;width:100%;height:100%;opacity:.95}
+.brush{position:absolute;inset:0;opacity:.28;mix-blend-mode:multiply;background:repeating-linear-gradient(112deg,transparent 0 9px,#a99b8533 9px 10px,transparent 10px 23px,#cbbda855 23px 26px)}
+.hero>*:not(.silk):not(.brush){position:relative}
+.hero .sprig{width:110px;opacity:.55}
+.hero .sl{left:-22px;top:18%;transform:rotate(25deg)}.hero .sr{right:-22px;top:18%;transform:rotate(-25deg) scaleX(-1)}
+.save{font-size:2rem;color:var(--burg)}
+.arch{width:min(74vw,330px);aspect-ratio:3/4;margin:1.1rem auto;border-radius:999px 999px 6px 6px;overflow:hidden;position:relative;box-shadow:0 0 0 6px var(--ivory),0 0 0 7px var(--gold),0 28px 50px -22px #35402f99}
+.arch img{width:100%;height:100%;object-fit:cover;display:block;filter:sepia(.28) saturate(.82) contrast(.94) brightness(.98)}
+.arch::after{content:"";position:absolute;inset:0;background:radial-gradient(120% 100% at 50% 40%,transparent 55%,#35402f44);mix-blend-mode:multiply}
+.names{font-size:clamp(3.2rem,15vw,5.6rem);color:var(--forest)}
+.names em{color:var(--burg);font-size:.7em;padding:0 .1em}
+.when{font-size:1.35rem;font-style:italic;letter-spacing:.04em}
+.where{color:var(--olive)}
+.count{display:flex;justify-content:center;align-items:flex-start;gap:clamp(.3rem,2.4vw,1rem);margin-top:1.6rem}
+.count div{min-width:clamp(58px,17vw,84px)}
+.count b{display:block;font-weight:500;font-size:clamp(2.1rem,9.5vw,3.4rem);line-height:1;font-variant-numeric:tabular-nums;color:var(--forest)}
+.count small{font-style:italic;font-size:1rem;color:var(--olive)}
+.count .sep{min-width:0;font-size:clamp(1.6rem,7vw,2.6rem);color:var(--gold);line-height:1}
+
+/* ---------- letter ---------- */
+.letter{padding:5.5rem 0 4rem;text-align:center}
+.card{position:relative;background:linear-gradient(170deg,#f7f3ea,var(--ivory));padding:3.2rem 1.6rem;box-shadow:0 20px 40px -24px #35402f88,0 0 0 1px #b29a7055;outline:1px solid var(--gold);outline-offset:-10px}
+.card p{max-width:34ch;margin:0 auto}
+.card .big{font-size:clamp(2.6rem,11vw,3.8rem);color:var(--burg);margin:.8rem 0}
+.card .note{font-style:italic;color:var(--olive);margin-top:1.4rem}
+
+/* ---------- gallery ---------- */
+.gallery{padding:1rem 0 5rem;display:grid;gap:3.2rem;justify-items:center}
+.gallery figure{width:min(78vw,340px)}
+.gallery figure:nth-child(2){justify-self:end;margin-right:max(1rem,calc((100vw - 760px)/2))}
+.gallery figure:nth-child(1){justify-self:start;margin-left:max(1rem,calc((100vw - 760px)/2))}
+.gallery .arch{width:100%;margin:0;aspect-ratio:4/5}
+.gallery figcaption{font-style:italic;color:var(--olive);margin-top:1.2rem;text-align:center}
+
+/* ---------- events ---------- */
+.events{position:relative;background:radial-gradient(100% 70% at 50% 0,#46543d,var(--forest));color:var(--ivory);padding:5rem 0;text-align:center;overflow:hidden}
+.events .sprig{width:130px;color:var(--sage);opacity:.35}
+.events h2,.rsvp h2{font-size:clamp(2.6rem,11vw,3.8rem)}
+.events h2{color:var(--champ)}
+.evgrid{display:grid;gap:1.6rem;margin-top:2.2rem}
+.ev{border:1px solid #b29a7099;padding:2.2rem 1.4rem;background:#ffffff08;position:relative}
+.ev::before{content:"";position:absolute;inset:6px;border:1px solid #b29a7044;pointer-events:none}
+.ev h3{font-size:1.9rem;color:var(--champ);font-style:italic}
+.ev .t{font-size:2.3rem;line-height:1.1;margin:.6rem 0 .2rem}
+.ev .d{color:var(--sage)}
+.ev .v{font-size:1.45rem;margin-top:1rem}
+.ev .a{font-size:1.02rem;color:var(--champ);max-width:36ch;margin:.3rem auto 1.4rem}
+.btns{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;font:inherit;font-size:1.05rem;padding:.6rem 1.4rem;border:1px solid var(--gold);background:none;color:var(--ivory);text-decoration:none;cursor:pointer;transition:background .3s,color .3s}
+.btn:hover,.btn:focus-visible{background:var(--gold);color:var(--forest)}
+.btn.fill{background:var(--burg);border-color:var(--burg);color:var(--ivory)}
+.btn.fill:hover,.btn.fill:focus-visible{background:#8a4650;color:#fff}
+.btn:disabled{opacity:.55;cursor:wait}
+
+/* ---------- rsvp ---------- */
+.rsvp{padding:5.5rem 0 3rem;text-align:center}
+.rsvp h2{color:var(--burg)}
+form{text-align:left;margin-top:2rem;display:grid;gap:1.6rem}
+fieldset{border:0}
+label.lb,legend{font-style:italic;color:var(--olive);display:block;margin-bottom:.4rem}
+input[type=text],textarea{width:100%;font:inherit;color:var(--forest);background:transparent;border:0;border-bottom:1px solid var(--taupe);padding:.5rem .1rem;border-radius:0;outline:none}
+textarea{resize:vertical;min-height:110px;border:1px solid var(--taupe);padding:.8rem;background:#ffffff40}
+input[type=text]:focus,textarea:focus{border-color:var(--burg)}
+.opts{display:grid;gap:.6rem}
+.opt input{position:absolute;opacity:0}
+.opt span{display:block;padding:.75rem 1rem;border:1px solid var(--taupe);cursor:pointer;transition:.25s;background:#ffffff30}
+.opt input:checked+span{background:var(--forest);color:var(--ivory);border-color:var(--forest)}
+.opt input:focus-visible+span,.btn:focus-visible,.mute:focus-visible,.env:focus-visible{outline:2px solid var(--burg);outline-offset:3px}
+.opts.row{grid-template-columns:repeat(3,1fr)}
+.opts.row span{text-align:center}
+.opt input:disabled+span{opacity:.45;cursor:not-allowed}
+.hp{position:absolute;left:-9999px}
+.err{color:var(--burg);font-style:italic;min-height:1.4em;text-align:center}
+.thanks{display:none;text-align:center;padding:2.4rem 1rem}
+.thanks .script{font-size:2.8rem;color:var(--burg)}
+
+.wishes{padding:1rem 0 5rem;text-align:center}
+.wishes h2{font-size:clamp(2.4rem,10vw,3.2rem);color:var(--forest)}
+#wlist{margin-top:1.8rem;display:grid;gap:1rem;max-height:620px;overflow-y:auto;text-align:left;padding:.4rem}
+.w{padding:1.2rem 1.3rem;background:linear-gradient(170deg,#f7f3ea,var(--ivory));border-left:2px solid var(--gold);box-shadow:0 8px 20px -16px #35402f}
+.w.new{animation:drop .8s ease}
+@keyframes drop{from{opacity:0;transform:translateY(-14px)}}
+.w b{font-weight:600;font-size:1.15rem}
+.w time{font-style:italic;font-size:.95rem;color:var(--taupe);margin-left:.5rem}
+.w p{margin-top:.3rem;white-space:pre-wrap;overflow-wrap:anywhere}
+.empty{font-style:italic;color:var(--olive);text-align:center}
+
+footer{background:var(--forest);color:var(--champ);text-align:center;padding:3.5rem 1rem calc(4.5rem + env(safe-area-inset-bottom,0px))}
+footer .script{font-size:3rem;color:var(--ivory)}
+
+.mute{position:fixed;right:max(1rem,env(safe-area-inset-right,0px));bottom:calc(1rem + env(safe-area-inset-bottom,0px));z-index:80;width:46px;height:46px;border-radius:50%;border:1px solid var(--gold);background:#35402fe6;color:var(--champ);display:none;place-items:center;cursor:pointer}
+.mute.on{display:grid}.mute svg{width:20px;height:20px}
+.mute .off{display:none}.mute.paused .off{display:block}.mute.paused .onn{display:none}
+@media(min-width:720px){.evgrid{grid-template-columns:1fr 1fr}.opts.two{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01s!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body class="lock">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="sprig" viewBox="0 0 100 180"><path d="M50 178C46 120 56 70 50 6" fill="none" stroke="currentColor" stroke-width="1.2"/><g fill="currentColor"><ellipse cx="36" cy="140" rx="17" ry="6" transform="rotate(-35 36 140)"/><ellipse cx="64" cy="118" rx="17" ry="6" transform="rotate(35 64 118)"/><ellipse cx="34" cy="92" rx="16" ry="5.5" transform="rotate(-35 34 92)"/><ellipse cx="66" cy="68" rx="15" ry="5.5" transform="rotate(35 66 68)"/><ellipse cx="40" cy="44" rx="12" ry="5" transform="rotate(-35 40 44)"/><ellipse cx="56" cy="18" rx="9" ry="4" transform="rotate(30 56 18)"/></g></symbol>
+<filter id="paint" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".011 .018" numOctaves="3" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="46"/><feGaussianBlur stdDeviation=".8"/></filter>
+</defs>
+</svg>
+
+<!-- COVER -->
+<section id="cover" aria-label="Opening">
+<svg class="sprig tl" aria-hidden="true"><use href="#sprig"/></svg><svg class="sprig tr" aria-hidden="true"><use href="#sprig"/></svg>
+<svg class="sprig bl" aria-hidden="true"><use href="#sprig"/></svg><svg class="sprig br" aria-hidden="true"><use href="#sprig"/></svg>
+<p class="to">A letter for you<b id="guest">Dear Guest</b></p>
+<button class="env" id="env" aria-label="Open the invitation">
+<div class="flap"><svg viewBox="0 0 100 58" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="fg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f8f4ec"/><stop offset="1" stop-color="#e3d9c5"/></linearGradient></defs>
+<polygon points="0,0 100,0 50,58" fill="url(#fg)"/><polygon points="3,0 97,0 50,53" fill="none" stroke="#fffdf7" stroke-width="2.4" stroke-dasharray=".9 1.5" stroke-linecap="round"/><polygon points="0,0 100,0 50,58" fill="none" stroke="#b29a70" stroke-width=".4" opacity=".7"/></svg></div>
+<div class="seal"><span>KJ</span></div>
+</button>
+<p class="tap">Tap the seal to open</p>
+</section>
+
+<!-- HERO -->
+<header class="hero" id="top">
+<svg class="silk" viewBox="0 0 400 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs>
+<linearGradient id="s1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F4F0E7"/><stop offset=".55" stop-color="#CBBDA8"/><stop offset="1" stop-color="#A99B85"/></linearGradient>
+<linearGradient id="s2" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EAE2D5"/><stop offset=".6" stop-color="#F4F0E7"/><stop offset="1" stop-color="#CBBDA8"/></linearGradient>
+<linearGradient id="s3" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#A99B85"/><stop offset=".5" stop-color="#EAE2D5"/><stop offset="1" stop-color="#FBF8F1"/></linearGradient>
+</defs>
+<rect width="400" height="800" fill="#EAE2D5"/>
+<g filter="url(#paint)">
+<path d="M-60 80C80 20 120 180 230 150S400 60 470 140V420C340 380 300 520 190 480S40 400-60 460Z" fill="url(#s1)" opacity=".85"/>
+<path d="M-60 360C60 330 140 470 250 430S390 330 470 400V700C360 660 290 790 170 740S30 650-60 710Z" fill="url(#s2)"/>
+<path d="M-60 620C90 560 150 720 270 690S410 610 470 660V900H-60Z" fill="url(#s3)" opacity=".95"/>
+<path d="M-40 230C70 200 130 300 220 280S360 220 440 270" fill="none" stroke="#FBF8F1" stroke-width="22" stroke-linecap="round" opacity=".6"/>
+<path d="M-40 540C60 510 140 590 240 560S380 520 440 560" fill="none" stroke="#FBF8F1" stroke-width="26" stroke-linecap="round" opacity=".55"/>
+</g></svg>
+<div class="brush"></div>
+<svg class="sprig sl" aria-hidden="true"><use href="#sprig"/></svg><svg class="sprig sr" aria-hidden="true"><use href="#sprig"/></svg>
+<p class="script save">Save the Date</p>
+<div class="arch"><img src="assets/photo-1.jpg" alt="Kevin and Jessie walking hand in hand along the shore at golden hour"></div>
+<h1 class="script names">Kevin <em>&amp;</em> Jessie</h1>
+<p class="when">Saturday, 20 November 2027</p>
+<p class="where">Medan, North Sumatra</p>
+<div class="count" id="count" role="timer" aria-label="Countdown to the wedding">
+<div><b id="cd">00</b><small>days</small></div><div class="sep">:</div>
+<div><b id="ch">00</b><small>hours</small></div><div class="sep">:</div>
+<div><b id="cm">00</b><small>minutes</small></div><div class="sep">:</div>
+<div><b id="cs">00</b><small>seconds</small></div>
+</div>
+</header>
+
+<!-- LETTER -->
+<section class="letter"><div class="wrap"><div class="card">
+<p>With hearts full of gratitude, and together with our families, we joyfully invite you to celebrate the marriage of</p>
+<p class="script big">Kevin Kurniawan<br>&amp; Jessie Asley</p>
+<div class="divider"><i></i></div>
+<p>Your presence will make our day complete.</p>
+<p class="note">May this day be kept like a love letter, treasured through the years by all who shared it with us.</p>
+</div></div></section>
+
+<!-- GALLERY -->
+<section class="gallery" aria-label="Our moments">
+<figure><div class="arch"><img src="assets/photo-2.jpg" loading="lazy" alt="Kevin kissing Jessie's forehead as they sit together on the sand"></div><figcaption>Where every quiet moment began to feel like home.</figcaption></figure>
+<figure><div class="arch"><img src="assets/photo-3.jpg" loading="lazy" alt="Kevin and Jessie laughing in the shallow waves at sunset"></div><figcaption>And we never stopped laughing.</figcaption></figure>
+</section>
+
+<!-- EVENTS -->
+<section class="events" id="events">
+<svg class="sprig" style="left:-30px;top:30px;transform:rotate(30deg)" aria-hidden="true"><use href="#sprig"/></svg>
+<svg class="sprig" style="right:-30px;bottom:30px;transform:rotate(-150deg)" aria-hidden="true"><use href="#sprig"/></svg>
+<div class="wrap" style="position:relative">
+<h2 class="script">The Celebration</h2>
+<div class="divider"><i></i></div>
+<p class="d">Saturday, 20 November 2027</p>
+<div class="evgrid">
+<article class="ev">
+<h3>Holy Matrimony</h3>
+<p class="t">10.00 WIB</p>
+<p class="v">GMI Gloria Medan</p>
+<p class="a">Jl. Letjend. Haryono MT No.38, Pusat Pasar, Medan Kota, Medan City, North Sumatra 20212</p>
+<div class="btns"><a class="btn" href="https://maps.app.goo.gl/EnGcgVcvFWhRsGcp6" target="_blank" rel="noopener">Open map</a>
+<a class="btn" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Holy%20Matrimony%20%E2%80%93%20Kevin%20%26%20Jessie&dates=20271120T030000Z/20271120T050000Z&location=GMI%20Gloria%20Medan%2C%20Jl.%20Letjend.%20Haryono%20MT%20No.38%2C%20Medan">Add to calendar</a></div>
+</article>
+<article class="ev">
+<h3>Reception</h3>
+<p class="t">18.30 WIB</p>
+<p class="v">Interlokal</p>
+<p class="a">Gedung Istana Koki, Jl. Teuku Cik Ditiro No.110A, Madras Hulu, Kec. Medan Polonia, Kota Medan, Sumatera Utara 20152</p>
+<div class="btns"><a class="btn" href="https://maps.app.goo.gl/XMJ9iduQ5hFzDJVp9" target="_blank" rel="noopener">Open map</a>
+<a class="btn" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Wedding%20Reception%20%E2%80%93%20Kevin%20%26%20Jessie&dates=20271120T113000Z/20271120T143000Z&location=Interlokal%2C%20Gedung%20Istana%20Koki%2C%20Jl.%20Teuku%20Cik%20Ditiro%20No.110A%2C%20Medan">Add to calendar</a></div>
+</article>
+</div></div></section>
+
+<!-- RSVP -->
+<section class="rsvp" id="rsvp"><div class="wrap">
+<h2 class="script">RSVP</h2>
+<p>We would be honoured to have you with us. Kindly let us know if you can come.</p>
+<form id="form" novalidate>
+<div><label class="lb" for="name">Your name</label><input type="text" id="name" name="name" maxlength="80" autocomplete="name" required></div>
+<fieldset><legend>Will you attend?</legend><div class="opts two">
+<label class="opt"><input type="radio" name="att" value="Yes, Holy Matrimony & Reception"><span>Yes, Holy Matrimony &amp; Reception</span></label>
+<label class="opt"><input type="radio" name="att" value="Yes, Holy Matrimony only"><span>Yes, Holy Matrimony only</span></label>
+<label class="opt"><input type="radio" name="att" value="Yes, Reception only"><span>Yes, Reception only</span></label>
+<label class="opt"><input type="radio" name="att" value="Unable to attend both"><span>Unable to attend both</span></label>
+</div></fieldset>
+<fieldset><legend>Number of guests (including you)</legend><div class="opts row" id="guests">
+<label class="opt"><input type="radio" name="guests" value="0"><span>0</span></label>
+<label class="opt"><input type="radio" name="guests" value="1"><span>1</span></label>
+<label class="opt"><input type="radio" name="guests" value="2"><span>2</span></label>
+</div></fieldset>
+<div><label class="lb" for="msg">Message for the bride &amp; groom</label><textarea id="msg" name="msg" maxlength="500" placeholder="Share a wish or a blessing…"></textarea></div>
+<input class="hp" type="text" id="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<p class="err" id="err" role="alert"></p>
+<div style="text-align:center"><button class="btn fill" id="send" type="submit">Send RSVP</button></div>
+</form>
+<div class="thanks" id="thanks"><p class="script">Thank you, <span id="tname"></span></p><p>Your reply has reached us, and your message is now on the wall below.</p></div>
+</div></section>
+
+<section class="wishes" id="wishes"><div class="wrap">
+<h2 class="script">Wishes &amp; Blessings</h2>
+<div class="divider"><i></i></div>
+<div id="wlist" aria-live="polite"><p class="empty">Loading messages…</p></div>
+</div></section>
+
+<footer><p class="script">Kevin &amp; Jessie</p><p>With love, K &amp; J · 20.11.2027</p></footer>
+
+<button class="mute" id="mute" aria-label="Toggle music"><svg class="onn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></svg><svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/><path d="M3 3l18 18"/></svg></button>
+<audio id="bgm" src="assets/music.mp3" loop preload="none"></audio>
+
+<script>
+/* ===== SETTINGS: paste your Apps Script Web App URL here (see README) ===== */
+const SCRIPT_URL = "";
+const WEDDING = new Date("2027-11-20T10:00:00+07:00");
+
+const $ = id => document.getElementById(id);
+const pad = n => String(n).padStart(2, "0");
+
+/* guest name from link: ?to=Name+Here */
+const to = new URLSearchParams(location.search).get("to");
+if (to) $("guest").textContent = "Dear " + to.slice(0, 60);
+
+/* open envelope + start music */
+const bgm = $("bgm"), mute = $("mute");
+bgm.volume = .6;
+$("env").addEventListener("click", () => {
+  $("env").classList.add("open");
+  bgm.play().then(() => mute.classList.add("on")).catch(() => { mute.classList.add("on", "paused"); });
+  setTimeout(() => { $("cover").classList.add("gone"); document.body.classList.remove("lock"); }, 1100);
+  setTimeout(() => { $("cover").style.display = "none"; }, 2400);
+}, { once: true });
+mute.addEventListener("click", () => {
+  if (bgm.paused) { bgm.play(); mute.classList.remove("paused"); } else { bgm.pause(); mute.classList.add("paused"); }
+});
+
+/* countdown */
+function tick() {
+  let d = Math.max(0, WEDDING - Date.now()), s = Math.floor(d / 1000);
+  $("cd").textContent = pad(Math.floor(s / 86400));
+  $("ch").textContent = pad(Math.floor(s % 86400 / 3600));
+  $("cm").textContent = pad(Math.floor(s % 3600 / 60));
+  $("cs").textContent = pad(s % 60);
+}
+tick(); setInterval(tick, 1000);
+
+/* wishes */
+function fmt(t) {
+  const d = new Date(t); if (isNaN(d)) return "";
+  return d.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
+}
+function wishEl(w, isNew) {
+  const el = document.createElement("div"); el.className = "w" + (isNew ? " new" : "");
+  const b = document.createElement("b"); b.textContent = w.name;
+  const t = document.createElement("time"); t.textContent = fmt(w.time);
+  const p = document.createElement("p"); p.textContent = w.message;
+  el.append(b, t, p); return el;
+}
+function renderWishes(list, newFirst) {
+  const box = $("wlist"); box.replaceChildren();
+  if (!list.length) { box.innerHTML = '<p class="empty">Be the first to leave a message for the happy couple.</p>'; return; }
+  list.forEach((w, i) => box.append(wishEl(w, newFirst && i === 0)));
+}
+let wishes = [];
+async function loadWishes() {
+  if (!SCRIPT_URL) { renderWishes(wishes); return; }
+  try {
+    const r = await fetch(SCRIPT_URL + "?action=wishes&t=" + Date.now());
+    const j = await r.json(); wishes = j.wishes || []; renderWishes(wishes);
+  } catch (e) { $("wlist").innerHTML = '<p class="empty">Messages could not be loaded right now.</p>'; }
+}
+loadWishes();
+
+/* if declining, guests = 0 */
+document.querySelectorAll('input[name="att"]').forEach(r => r.addEventListener("change", () => {
+  const no = r.value.startsWith("Unable");
+  document.querySelectorAll('input[name="guests"]').forEach(g => { g.disabled = no; if (no) g.checked = g.value === "0"; });
+  if (!no) document.querySelectorAll('input[name="guests"]').forEach(g => { if (g.value === "0") g.checked = false; });
+}));
+
+/* submit RSVP */
+$("form").addEventListener("submit", async e => {
+  e.preventDefault();
+  const err = $("err"); err.textContent = "";
+  if ($("hp").value) return;
+  const name = $("name").value.trim();
+  const att = (document.querySelector('input[name="att"]:checked') || {}).value;
+  const g = (document.querySelector('input[name="guests"]:checked') || {}).value;
+  const message = $("msg").value.trim();
+  if (!name) return err.textContent = "Please enter your name.";
+  if (!att) return err.textContent = "Please choose your attendance.";
+  if (g === undefined) return err.textContent = "Please choose the number of guests.";
+  if (!att.startsWith("Unable") && g === "0") return err.textContent = "Guests must be 1 or 2 if you are attending.";
+  const btn = $("send"); btn.disabled = true; btn.textContent = "Sending…";
+  try {
+    if (SCRIPT_URL) {
+      const r = await fetch(SCRIPT_URL, { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify({ name, attendance: att, guests: Number(g), message }) });
+      const j = await r.json(); if (!j.ok) throw new Error(j.error || "failed");
+    }
+    if (message) { wishes.unshift({ name, message, time: new Date().toISOString() }); renderWishes(wishes, true); }
+    $("form").style.display = "none"; $("tname").textContent = name.split(" ")[0]; $("thanks").style.display = "block";
+    $("wishes").scrollIntoView({ behavior: "smooth" });
+    if (SCRIPT_URL) setTimeout(loadWishes, 2500);
+  } catch (x) {
+    err.textContent = "Sorry, your RSVP could not be sent. Please check your connection and try again.";
+    btn.disabled = false; btn.textContent = "Send RSVP";
+  }
+});
+</script>
+</body>
+</html>
